@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/positive-multipliers. This repository is kept as a read-only archive.
+
 # Positive multipliers for sums of squares at smooth nonisolated zeros
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
